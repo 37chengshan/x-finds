@@ -408,12 +408,374 @@
         "注意：非官方项目，Claude 是 Anthropic 商标；仓库为 clean-room 重绘，不含官方字体、图标与音频资产。",
         "用户原消息为一段视频文案：配音为 AI 合成（Qwen-TTS），画面里的界面为示意重绘，配乐钢琴 CC BY 3.0。"
       ]
+    },
+    {
+      "id": "20261224-game-model-detail",
+      "title": "game-model-detail：14 条游戏建模去塑料感提示词与 Skill",
+      "url": "https://github.com/starwakelabs-sketch/game-model-detail",
+      "type": "仓库",
+      "tags": [
+        "UE5",
+        "3D建模",
+        "Skill",
+        "Prompt",
+        "游戏开发"
+      ],
+      "date": "2026-12-24",
+      "source": "X 刷到 · @0xTanlang",
+      "note": "把「画质拉满」拆成 14 条可执行建模细节指令（门窗进深、石板高低差、果筐交错编织、干湿变化、同机位对比）。",
+      "detail": [
+        "原推：https://x.com/0xTanlang/status/2136062585925767267",
+        "许可：无 LICENSE（只学思路，不搬原文进仓）。",
+        "核心好习惯：关材质看纯灰白模辨进深厚度；固定光影镜头同机位前后对比。"
+      ]
+    },
+    {
+      "id": "20261224-byomocap",
+      "title": "BYOMocap v0.9.0：AI 视频转 60fps 3D 动作与双手武器锁握 IK",
+      "url": "https://github.com/aigengame/BYOMocap",
+      "type": "仓库",
+      "tags": [
+        "动捕",
+        "UE5",
+        "Blender",
+        "ComfyUI",
+        "MIT"
+      ],
+      "date": "2026-12-24",
+      "source": "X 刷到 · @masibiancao",
+      "note": "MIT 代码：虚拟动捕演员 + 60fps 视频提动作 + 双手长兵器 <4mm 耦合 IK + 动作质检门 + Mixamo/FBX 批重定向，导出 glTF 2.0。",
+      "detail": [
+        "原推：https://x.com/masibiancao/status/2136000998506147951",
+        "门户：https://aigengame.xyz",
+        "许可：仓库代码 MIT；gem_soma 后端可商用（NVIDIA Open Model / Meta DINOv3）；flowhmr_wilor 后端含 SMPL-H/MANO/AGPL 为研究非商用。",
+        "兼容：需 16GB+ CUDA 或 Colab L4（约 2.3 分钟/条）；本机 Blender 5.3.0 较文档 5.2 需先试跑 1 条。",
+        "已稀疏入库 broom-game/vendor/BYOMocap/。"
+      ]
+    },
+    {
+      "id": "20261224-katr-ieme-no-slop",
+      "title": "AI 做游戏防 slop 的 7 步法（暗黑巨物秘境参考）",
+      "url": "https://x.com/katr_ieme/status/2135789339200098335",
+      "type": "文章",
+      "tags": [
+        "游戏设计",
+        "美术",
+        "AI工作流",
+        "构图",
+        "副本参考"
+      ],
+      "date": "2026-12-24",
+      "source": "X 刷到 · @katr_ieme",
+      "note": "7 条接地气的反垃圾味原则：做小打磨、写清从每张参考偷哪一点、先定 4-5 色/一种光/禁区清单、一次只改一件事、截图直比参考。",
+      "detail": [
+        "画面亮点：大留白（草海/雪原占 60%）+ 超低角度 6°-14° 强逆光 + 巨物剪影压顶（巨剑/巨像/石拱）+ 单主导色 + 中近距同色厚雾。",
+        "适合用来做独立副本 / 大头目秘境（显存轻松压在 1.5GB 以内，与晴日主城形成强反差）。"
+      ]
+    },
+    {
+      "id": "20261224-lol-vfx-style-guide",
+      "title": "《英雄联盟 VFX 风格指南》中文+英文原版阅读站与 PDF",
+      "url": "https://ricocc.github.io/lol-vfx-style-guide/",
+      "type": "项目",
+      "tags": [
+        "VFX",
+        "特效",
+        "游戏美术",
+        "可读性",
+        "PDF"
+      ],
+      "date": "2026-12-24",
+      "source": "X 刷到 · @ricouii",
+      "note": "Riot 官方公开的特效圣经多语言在线版 + 原版 PDF：讲玩法可读性、主次层级、明度、色彩、形状与时间节奏，附 7 段演示。",
+      "detail": [
+        "原推：https://x.com/ricouii/status/2136010231809442186",
+        "仓库：https://github.com/ricocc/lol-vfx-style-guide",
+        "许可：无开源许可，版权归 Riot Games（内部学习与审片尺子，不搬进发行包）。",
+        "已稀疏入库中英 PDF 至 broom-game/vendor/lol-vfx-style-guide/。"
+      ]
+    },
+    {
+      "id": "20261224-pose-character-atlas",
+      "title": "POSE & CHARACTER Atlas：7,162 项四合一角色/姿势/穿搭/发型参考库",
+      "url": "https://ai-pose-gallery.anhao.app/characters",
+      "type": "项目",
+      "tags": [
+        "角色参考",
+        "姿势",
+        "ControlNet",
+        "发型",
+        "CC0"
+      ],
+      "date": "2026-12-24",
+      "source": "X 刷到 · @kkkm2238",
+      "note": "1,000 原创角色三视图 + 288 组 5 视角姿势（含白模与深度图）+ 3,224 穿搭 + 1,499 张宣称 CC0 的 51 种发型人像，支持拼配方与 MCP。",
+      "detail": [
+        "原推：https://x.com/kkkm2238/status/2135746057544061218",
+        "许可：仅人像部分推文标明 CC0，其余分类入资产前需逐项核查。"
+      ]
+    },
+    {
+      "id": "20261224-jackmudr-blender-webgl",
+      "title": "Blender 减面烘焙光照 + WebGL2 自研引擎做 iPhone 小游戏案例",
+      "url": "https://x.com/Jackmudr/status/2135998098233278700",
+      "type": "文章",
+      "tags": [
+        "Blender",
+        "WebGL2",
+        "优化",
+        "独立游戏"
+      ],
+      "date": "2026-12-24",
+      "source": "X 刷到 · @Jackmudr",
+      "note": "200 万面压到 7 万面 + Cycles 烘光 + ASTC 压缩 + 纯 JS/WebGL2，给网页/手游小场景减负的 AI 协作思路。",
+      "detail": [
+        "无新开源工具/插件；对 UE5 开放世界仅作轻量优化理念参考。"
+      ]
+    },
+    {
+      "id": "20261224-charakuru",
+      "title": "Charakuru：AI 自动捏二次元 3D 角色（含绑骨与表情）",
+      "url": "https://github.com/nanocle/Charakuru",
+      "type": "仓库",
+      "tags": [
+        "3D角色",
+        "二次元",
+        "VTuber",
+        "绑骨"
+      ],
+      "date": "2026-12-24",
+      "source": "X 刷到 · @haoge6699",
+      "note": "3,861 star：描述即可自动生成二次元 3D 角色、绑骨、表情和瞳孔骨，适合 VTuber 或二次元项目。",
+      "detail": [
+        "原推：https://x.com/haoge6699/status/2135920898125226153",
+        "许可：Charakuru Source-Available License v2.0（自定义非 MIT 许可，商业/组织用途另算）。"
+      ]
+    },
+    {
+      "id": "20261224-hy-motion-pipeline",
+      "title": "HY Motion Studio：腾讯 HY-Motion 1.0 + GVHMR 桌面动作工具",
+      "url": "https://github.com/wa-ys/HY-Motion-Pipeline",
+      "type": "仓库",
+      "tags": [
+        "动捕",
+        "ComfyUI",
+        "UE5",
+        "文生动作",
+        "GPL-3.0"
+      ],
+      "date": "2026-12-24",
+      "source": "X 刷到 · @cutetoxicguy",
+      "note": "Windows 桌面应用，整合 HY-Motion 1.0 文生动作与 GVHMR 视频提动作，支持 Mixamo / Unreal Mannequin 重定向与手指姿态微调。",
+      "detail": [
+        "原推：https://x.com/cutetoxicguy/status/2135888195489591703",
+        "许可：软件 GPL-3.0；HY-Motion 1.0 排除欧盟/英国/韩国；GVHMR+SMPL-X 非商用研究用；推荐 16GB 显存（可用 Colab L4）。"
+      ]
+    },
+    {
+      "id": "20261224-palm-heat",
+      "title": "Palm Heat：Higgsfield 开源的 UE 5.8 迈阿密第三人称开放世界",
+      "url": "https://github.com/david-higgsfield/palm-heat",
+      "type": "仓库",
+      "tags": [
+        "UE5",
+        "开放世界",
+        "C++",
+        "游戏源码",
+        "参考工程"
+      ],
+      "date": "2026-12-24",
+      "source": "X 刷到 · @codecloude",
+      "note": "完整 UE 5.8 开放世界驾驶动作工程（撞车掉壳、人群、物理分步、贴墙镜头、三时段灯光），另有 Windows/Mac 成品包可试手感。",
+      "detail": [
+        "原推：https://x.com/codecloude/status/2135877746668585342",
+        "许可：无开源许可（只读学习工程思路与参数，严禁直接抄代码/资产）。",
+        "已稀疏入库 Source/Config/docs 至 broom-game/vendor/palm-heat/（仅 17MB）。",
+        "重点可学：PalmPhysStep、PalmImpactFeedback/BlastFx、PalmNearCam、PalmPopulation、DefaultPalmBeachLook.ini。"
+      ]
+    },
+    {
+      "id": "20261224-bluring-water-slash",
+      "title": "Bluring 水系斩击 VFX 特效包（itch.io）",
+      "url": "https://blvesky.itch.io",
+      "type": "项目",
+      "tags": [
+        "VFX",
+        "水系斩击",
+        "UE5",
+        "Godot",
+        "Unity"
+      ],
+      "date": "2026-12-24",
+      "source": "X 刷到 · @Blueskygvuo",
+      "note": "可直接丢进 UE5/Unity/Godot 并随时改色的水系斩击特效展示（可作飞剑/水系 Boss 招式备选）。",
+      "detail": [
+        "原推：https://x.com/Blueskygvuo/status/2135794951724380512",
+        "备注：站点有 Cloudflare 人机验证，未自动读取价格与具体源文件格式，需手动打开查看。"
+      ]
+    },
+    {
+      "id": "20261224-freegame3dassets",
+      "title": "FreeGame3DAssets：2,819 个免费 CC0 游戏 3D/贴图/贴花/天空盒",
+      "url": "https://3d.freegameui.net",
+      "type": "项目",
+      "tags": [
+        "CC0",
+        "3D资产",
+        "PBR",
+        "贴花",
+        "天空盒",
+        "UE5"
+      ],
+      "date": "2026-12-24",
+      "source": "X 刷到 · @mitakamikata",
+      "note": "免注册免署名 CC0，直接导出 FBX/GLB：500+ 模型套件、500+ PBR、1,000+ 裂纹贴花、100+ 天空盒 + 姐妹站 2,513 个 CC0 UI 图标。",
+      "detail": [
+        "原推：https://x.com/mitakamikata/status/2131308002573750611",
+        "姐妹站（2,513 CC0 UI 图标）：https://freegameui.net",
+        "还提供 AI CLI 工具自动拉取背景与小道具。"
+      ]
+    },
+    {
+      "id": "20261224-worldflow",
+      "title": "WorldFlow：先算物理状态再渲染视频（ICLR 2027）",
+      "url": "https://arxiv.org/abs/2612.35523",
+      "type": "文章",
+      "tags": [
+        "AI视频",
+        "世界模型",
+        "物理",
+        "论文"
+      ],
+      "date": "2026-12-24",
+      "source": "X 刷到 · @LiuGuang710820",
+      "note": "快手可灵 × 南洋理工 MMLab：先在原生 V-JEPA 2.1 空间算时空物理状态，再在 VAE 空间渲染光影纹理，降低运动穿帮。",
+      "detail": [
+        "原推：https://x.com/LiuGuang710820/status/2136010621615571449",
+        "面向 AI 视频生成研究，非 UE5 实时游戏工具。"
+      ]
+    },
+    {
+      "id": "20261224-enes-wind-slash",
+      "title": "Wind Slash：带落叶跟随节奏的风刃斩击特效参考",
+      "url": "https://x.com/eneshalici44/status/2135749883328147798",
+      "type": "灵感",
+      "tags": [
+        "VFX",
+        "风刃",
+        "落叶",
+        "Unity",
+        "节奏参考"
+      ],
+      "date": "2026-12-24",
+      "source": "X 刷到 · @eneshalici44",
+      "note": "风格化战斗 VFX 演示，重点可参考落叶跟随挥砍时间曲线的拖尾节奏（成品为 Unity 包，只看表现不接 UE）。",
+      "detail": [
+        "原推：https://x.com/eneshalici44/status/2135749883328147798"
+      ]
+    },
+    {
+      "id": "20261224-shader-skills",
+      "title": "Shader Skills：经 GPU 校验的 SDF 与 GLSL 依赖打包工具",
+      "url": "https://github.com/gokayfem/shader-skills",
+      "type": "仓库",
+      "tags": [
+        "Shader",
+        "GLSL",
+        "WebGL2",
+        "SDF",
+        "Skill",
+        "MIT"
+      ],
+      "date": "2026-12-24",
+      "source": "X 刷到 · @lichanglong6",
+      "note": "1,535 star MIT：275 个 GLSL 函数、43 个交互案例与依赖打包器，GPU 预检光线步进 SDF 是否跨穿；面向 Shadertoy/WebGL2。",
+      "detail": [
+        "原推：https://x.com/lichanglong6/status/2136003598345806136",
+        "注意：只支持 GLSL ES 3.00 / WebGL2，不支持 HLSL / UE5。"
+      ]
+    },
+    {
+      "id": "20261224-weytant-ue5-hair-shader",
+      "title": "Weytant 鸣潮风二次元头发着色器（UE 5.6+ 免费）",
+      "url": "https://x.com/Weytant_V/status/2136043154524545499",
+      "type": "灵感",
+      "tags": [
+        "UE5",
+        "头发着色器",
+        "二次元",
+        "天使环"
+      ],
+      "date": "2026-12-24",
+      "source": "X 刷到 · @Weytant_V",
+      "note": "仅需色图和 HM 图 2 张贴图即可实现随光源转动的二次元头发阴影和天使环（UE 5.6+ 免费，适合卡通/换皮角色）。",
+      "detail": [
+        "原推：https://x.com/Weytant_V/status/2136043154524545499",
+        "写实都市主角以外的卡通/二次元风格备选。"
+      ]
+    },
+    {
+      "id": "20261224-semichenkko-tsushima-prompt",
+      "title": "对马岛之魂风格 Blender+AI 提示词重写对比",
+      "url": "https://x.com/semichenkko/status/2135860304667930762",
+      "type": "文章",
+      "tags": [
+        "Prompt",
+        "Blender",
+        "美术方向",
+        "AI工作流"
+      ],
+      "date": "2026-12-24",
+      "source": "X 刷到 · @semichenkko",
+      "note": "核心经验：「做成 3A」只是目标不是指令，给出具体参考作品定基调 + 明确写材质与光照才能从廉价手游味翻身。",
+      "detail": [
+        "原推：https://x.com/semichenkko/status/2135860304667930762"
+      ]
+    },
+    {
+      "id": "20261224-mesh-2-hair",
+      "title": "mesh-2-hair：把整块 .glb 人头拆成 3D 发丝曲线并导 UE5 Alembic",
+      "url": "https://github.com/vibegameengine/mesh-2-hair",
+      "type": "仓库",
+      "tags": [
+        "头发",
+        "UE5",
+        "MetaHuman",
+        "WebGPU",
+        "MIT"
+      ],
+      "date": "2026-12-24",
+      "source": "X 刷到 · @dextune",
+      "note": "513 star MIT：浏览器 WebGPU 自动把粘连在人头网格里的头发/胡须/眉毛拆成 5 区曲线并补全头皮，支持梳剪并导 UE5/MetaHuman .abc。",
+      "detail": [
+        "原推：https://x.com/dextune/status/2135903282619097289",
+        "8GB 显存建议用法：导出曲线进 Blender 烘成 Hair Cards 发片 + 深度/流向图，再配 MSM_Hair + KawaiiPhysics。"
+      ]
+    },
+    {
+      "id": "20261224-alec-wall-bounce",
+      "title": "墙面反弹跳跑酷接触规划演示（基于 Nvidia Metatron）",
+      "url": "https://x.com/AlecSaysThings/status/2135770875408351638",
+      "type": "灵感",
+      "tags": [
+        "跑酷",
+        "运动控制",
+        "AI研究",
+        "物理"
+      ],
+      "date": "2026-12-24",
+      "source": "X 刷到 · @AlecSaysThings",
+      "note": "把靠近墙面的速度向量当台球弹边，最多连算 3 次反射落点规划连续墙跳跑酷（模型权重未开源，只借鉴思路）。",
+      "detail": [
+        "原推：https://x.com/AlecSaysThings/status/2135770875408351638",
+        "底层论文参考：https://research.nvidia.com/labs/par/projects/metatron/"
+      ]
     }
   ],
   "meta": {
     "description": "刷 X 刷到的好仓库 / 文章 / 项目 / 灵感收藏夹",
     "how_to_add": "把链接 + 一句话“好在哪”发给苏茜，她会追加到 data.json 并推送到 GitHub Pages",
     "name": "x-finds",
-    "updated": "2026-11-08"
+    "updated": "2026-12-24"
   }
 }
