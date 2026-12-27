@@ -770,12 +770,846 @@
         "原推：https://x.com/AlecSaysThings/status/2135770875408351638",
         "底层论文参考：https://research.nvidia.com/labs/par/projects/metatron/"
       ]
+    },
+    {
+      "id": "20261225-slashfx",
+      "date": "2026-12-25",
+      "title": "slashfx：Rust 程序化剑气/斩击 Flipbook 生成器（MIT）",
+      "type": "仓库",
+      "source": "X 刷到",
+      "url": "https://github.com/KanghyuckMoon/slashfx",
+      "tags": [
+        "VFX",
+        "Flipbook",
+        "Rust",
+        "MIT",
+        "UE5",
+        "斩击"
+      ],
+      "note": "支持火/水/雷/水晶/光/毒/影 7 种属性、5 条轨道导出透明 PNG + JSON，MIT 许可代码和生成物均可商用。",
+      "detail": [
+        "演示：moonswork.stream/slash-lab/",
+        "内置 Unity 与 Godot 4 播放示例，UE Niagara 建议用 --alpha straight 并关掉 Mipmap 防溢色。",
+        "局限：单机位 2D 序列帧不带光照，适合当辅助刀光层或离线对比调参。"
+      ]
+    },
+    {
+      "id": "20261225-ai-pose-gallery-zh",
+      "date": "2026-12-25",
+      "title": "ai-pose-gallery-zh：AI 角色/姿势/服装参考工作台 + Remote MCP",
+      "type": "仓库",
+      "source": "X 刷到",
+      "url": "https://github.com/anhao/ai-pose-gallery-zh",
+      "tags": [
+        "角色参考",
+        "姿势",
+        "MCP",
+        "ComfyUI",
+        "MIT"
+      ],
+      "note": "含 1,000 角色卡、1,439 姿势/深度图、3,224 服装、1,499 人像，支持免克隆 Remote MCP 和 ComfyUI 插件。",
+      "detail": [
+        "许可区分：代码 MIT；图片数据非 MIT（人像原站 CC0，其余姿势/服装/角色卡仅限个人学习参考、禁再分发）。",
+        "仓库较大（约 6.8GB），概念阶段按需只看网页或 MCP 即可。"
+      ]
+    },
+    {
+      "id": "20261225-jamesmalsawm-ocean",
+      "date": "2026-12-25",
+      "title": "WebGL 实时海洋物理 + 船尾迹 + 鲸跃水面演示",
+      "type": "灵感",
+      "source": "X 刷到",
+      "url": "https://x.com/JamesMalsawm/status/2135925936172175594",
+      "tags": [
+        "水面",
+        "海洋",
+        "WebGL",
+        "VFX",
+        "视觉参考"
+      ],
+      "note": "30 秒闭源演示视频：波浪层次、船尾白沫尾迹、鲸跃水花与动态光影反射质感参考。",
+      "detail": [
+        "无开源仓库，仅作视觉氛围和水面质量对标。"
+      ]
+    },
+    {
+      "id": "20261225-bukiya-cloak-rig",
+      "date": "2026-12-25",
+      "title": "披风/斗篷绑骨防穿模技巧图解（@Studio_BUKIYA）",
+      "type": "灵感",
+      "source": "X 刷到",
+      "url": "https://x.com/Studio_BUKIYA/status/2136181411623338032",
+      "tags": [
+        "绑骨",
+        "布料",
+        "斗篷",
+        "角色",
+        "技巧"
+      ],
+      "note": "把骨链起点抬高到上臂/肩关节枢轴上方，外列包肩臂、内列贴前缘，减少抬手干扰和复杂位置约束。",
+      "detail": [
+        "纯图解技巧分享，无仓库。"
+      ]
+    },
+    {
+      "id": "20261225-jettelly-car-explosion",
+      "date": "2026-12-25",
+      "title": "Unity VFX Graph + EmberGen 汽车爆炸折射扭曲参考",
+      "type": "灵感",
+      "source": "X 刷到",
+      "url": "https://www.artstation.com/artwork/EzYQNv",
+      "tags": [
+        "爆炸",
+        "VFX",
+        "折射",
+        "EmberGen",
+        "视觉参考"
+      ],
+      "note": "爆开瞬间的空间折射扭曲（Refraction / Heat Haze）质感与时长参考。",
+      "detail": [
+        "参考作品（ArtStation 页面），非开源资产包。"
+      ]
+    },
+    {
+      "id": "20261226-changthang-drive",
+      "date": "2026-12-26",
+      "title": "changthang-drive：《羌塘无人区》WebGL 单文件开放驾驶",
+      "type": "仓库",
+      "source": "X 刷到",
+      "url": "https://github.com/www222fff/changthang-drive",
+      "tags": [
+        "Three.js",
+        "WebGL",
+        "开放世界",
+        "CC0",
+        "ISC"
+      ],
+      "note": "纯 JS + Three.js 打包 7.69MB 单 HTML，代码 ISC 许可；内含精选 Poly Haven CC0 天空/地表清单与轻量化验收脚本。",
+      "detail": [
+        "在线版：tibet.hashneuron.space",
+        "值得参考：bake_sky.py 全景烘焙思路和 check.mjs 自动检查方向/相机/暂停/复位。"
+      ]
+    },
+    {
+      "id": "20261226-gamedev-ai-slash-trail",
+      "date": "2026-12-26",
+      "title": "GameDev-AI：完美弹反 / 挥剑金弧残影算法 demo（MIT）",
+      "type": "仓库",
+      "source": "X 刷到",
+      "url": "https://github.com/csdjk/GameDev-AI",
+      "tags": [
+        "VFX",
+        "拖尾",
+        "Three.js",
+        "MIT",
+        "算法"
+      ],
+      "note": "MIT 开源，含 41 姿势采样 + 外/内沿铺带 + 头部实时吸附刀身、尾部保弧的挥剑弧线拖尾实现。",
+      "detail": [
+        "解决高速挥杖/刀光拖尾折角抄近路问题的直观算法参考。"
+      ]
+    },
+    {
+      "id": "20261226-unreal-mcp",
+      "date": "2026-12-26",
+      "title": "ChiR24/Unreal_mcp：支持 UE 5.0–5.9 的 MCP 桥（MIT）",
+      "type": "仓库",
+      "source": "X 刷到",
+      "url": "https://github.com/ChiR24/Unreal_mcp",
+      "tags": [
+        "UE5",
+        "UE5.9",
+        "MCP",
+        "自动化",
+        "MIT"
+      ],
+      "note": "开源 MIT，1,165 star，标明支持 UE 5.0–5.9，用于 Agent 驱动虚幻编辑器工作流。",
+      "detail": [
+        "可作为 UE 自动化工具对比参考。"
+      ]
+    },
+    {
+      "id": "20261226-trellis2",
+      "date": "2026-12-26",
+      "title": "microsoft/TRELLIS.2：图生 3D 高质量资产模型（MIT）",
+      "type": "仓库",
+      "source": "X 刷到",
+      "url": "https://github.com/microsoft/TRELLIS.2",
+      "tags": [
+        "3D生成",
+        "图生3D",
+        "AI",
+        "MIT"
+      ],
+      "note": "微软开源 MIT 图生 3D 模型（约 14k star），适合道具/摆件快速原型生成。",
+      "detail": [
+        "注意核查依赖模型权重（如 DINOv3）的单独许可条款。"
+      ]
+    },
+    {
+      "id": "20261226-unirig",
+      "date": "2026-12-26",
+      "title": "VAST-AI-Research/UniRig：开源自动绑骨工具（MIT）",
+      "type": "仓库",
+      "source": "X 刷到",
+      "url": "https://github.com/VAST-AI-Research/UniRig",
+      "tags": [
+        "绑骨",
+        "3D",
+        "自动化",
+        "MIT"
+      ],
+      "note": "约 2.9k star，MIT 许可，面向道具/生物/非标模型的自动骨骼绑定。",
+      "detail": [
+        "适合补齐非人形小怪或动态道具的绑骨流程。"
+      ]
+    },
+    {
+      "id": "20261226-wobble-fx",
+      "date": "2026-12-26",
+      "title": "wobble-fx：11 层可开关水面着色器拆解实验室（MIT）",
+      "type": "仓库",
+      "source": "X 刷到",
+      "url": "https://github.com/dxu/wobble-fx",
+      "tags": [
+        "水面",
+        "Shader",
+        "GLSL",
+        "Three.js",
+        "MIT"
+      ],
+      "note": "MIT 开源，交互式拆解焦散、弯月面（Meniscus）、吸收/折射/泡沫 11 层水面公式。",
+      "detail": [
+        "在线体验：dxu.github.io/water-shader-lab/",
+        "虽是 Three.js/GLSL 实现，但弯月面和焦散算式很适合迁移到 UE 材质参考。"
+      ]
+    },
+    {
+      "id": "20261227-rinban-vfx-index",
+      "date": "2026-12-27",
+      "title": "Rinban Academy：234+ 条游戏 VFX 分类检索参考库",
+      "type": "项目",
+      "source": "X 刷到",
+      "url": "https://www.rinban.com/intro/contentlist/31",
+      "tags": [
+        "VFX",
+        "参考库",
+        "特效",
+        "免费",
+        "UE"
+      ],
+      "note": "前 Nexon/Neowiz 主美维护的免费公开在线特效索引，按属性、技能类型、对象分类直跳 YouTube 时间戳。",
+      "detail": [
+        "涵盖《流放之路 2》《黑神话：悟空》《影之刃零》《鸣潮》《终末地》等风格化/半写实招式拆解。",
+        "仅学习节奏、层次、配色与范围，严禁搬运原视频/贴图资产。"
+      ]
+    },
+    {
+      "id": "20261227-ghoties-sword-motion",
+      "date": "2026-12-27",
+      "title": "单手剑/挥杖动作两阶段法（@ghoties_pf 笔记）",
+      "type": "文章",
+      "source": "X 刷到",
+      "url": "https://x.com/ghoties_pf/status/2137101832665317637",
+      "tags": [
+        "动作",
+        "动画",
+        "工作流",
+        "参考"
+      ],
+      "note": "先把动作拆成「写实自然运动链（腰→胸→肩→肘→梢，肘先行）」和「蓄力停顿夸张缓急」两阶段，避免甩手腕轻飘感。",
+      "detail": [
+        "适合作为手部挥舞、待机和施法动作审查口径。"
+      ]
+    },
+    {
+      "id": "20261227-one-drawing-3d-dir",
+      "date": "2026-12-27",
+      "title": "one-drawing.pages.dev：AI 3D 资产流程与 74 个开源仓导航",
+      "type": "项目",
+      "source": "X 刷到",
+      "url": "https://one-drawing.pages.dev/",
+      "tags": [
+        "3D",
+        "导航站",
+        "开源目录",
+        "AI工作流"
+      ],
+      "note": "免费静态导航站，汇总 54 角色 + 22 物件拆解、74 个 GitHub 开源仓与 15 步自动质检闭环。",
+      "detail": [
+        "每个子仓库许可各不相同，实际引入前须单独核查。"
+      ]
+    },
+    {
+      "id": "20261227-openclouds",
+      "date": "2026-12-27",
+      "title": "OpenClouds：UE 5.9 原生体积云 / 昼夜 / 暴雨闪电 / 雾（MIT）",
+      "type": "仓库",
+      "source": "主动调研",
+      "url": "https://github.com/OpenLevelKit/OpenClouds",
+      "tags": [
+        "UE5.9",
+        "天空",
+        "体积云",
+        "天气",
+        "MIT"
+      ],
+      "note": "UE 5.9 整包天空天气：十种云属、风暴延时、雨幕、闪电、地面光斑与雾，MIT 许可可商用。",
+      "detail": [
+        "官网：openlevelkit.dev/plugins/openclouds/",
+        "使用前注意在项目里核查性能/显存，打包时把材质目录加进 AlwaysCook。"
+      ]
+    },
+    {
+      "id": "20261227-unrealtail",
+      "date": "2026-12-27",
+      "title": "UnrealTail：程序化天空天气/双级联体积云/分叉闪电（UE 5.8，MIT）",
+      "type": "仓库",
+      "source": "主动调研",
+      "url": "https://github.com/Tzeentchnet/UnrealTail",
+      "tags": [
+        "UE5",
+        "天空",
+        "体积云",
+        "闪电",
+        "MIT"
+      ],
+      "note": "Tailfin 的 UE 5.8 C++/HLSL 移植版，含双级联 3D 体积云、分叉闪电、雨幕和挡风玻璃雨滴，MIT 许可。",
+      "detail": [
+        "5.9 工程可借鉴其 5 个 .usf 着色器（云/步进/解析/合成）和天气参数。"
+      ]
+    },
+    {
+      "id": "20261227-openwater",
+      "date": "2026-12-27",
+      "title": "OpenWater：UE 5.9 GPU 浅水模拟 + Single Layer Water（MIT）",
+      "type": "仓库",
+      "source": "主动调研",
+      "url": "https://github.com/OpenLevelKit/OpenWater",
+      "tags": [
+        "UE5.9",
+        "水面",
+        "海滩",
+        "GPU模拟",
+        "MIT"
+      ],
+      "note": "UE 5.9 原生 GPU 浅水与潮池模拟，海浪推湿沙、退水反光、泡沫岩石遮挡一体，MIT 许可；场景配 Poly Haven CC0。",
+      "detail": [
+        "在线 WaterLab 试玩：openlevelkit.dev/play/",
+        "含 17 个场景（潮池、河口、瀑布、船尾迹、浮标）。"
+      ]
+    },
+    {
+      "id": "20261227-swash",
+      "date": "2026-12-27",
+      "title": "Swash：GPU 浅水方程海滩冲浪 / 拉丝泡沫 / 可挖湿沙（MIT）",
+      "type": "仓库",
+      "source": "主动调研",
+      "url": "https://github.com/Zicore/swash",
+      "tags": [
+        "水面",
+        "海滩",
+        "浅水方程",
+        "WebGPU",
+        "MIT"
+      ],
+      "note": "512×512 GPU 求解浅水方程，破浪、冲滩、退水泡沫拉丝和可挖湿沙效果出色，MIT 许可。",
+      "detail": [
+        "UE 5.8 移植版：github.com/Tzeentchnet/Swash-UnrealEngine",
+        "在线体验：zicore.github.io/swash/"
+      ]
+    },
+    {
+      "id": "20261227-anywater",
+      "date": "2026-12-27",
+      "title": "AnyWater：UE 5.8 / Blender / Three.js 三引擎对齐海面（MIT）",
+      "type": "仓库",
+      "source": "主动调研",
+      "url": "https://github.com/apekshik/anywater",
+      "tags": [
+        "UE5",
+        "水面",
+        "海岸线",
+        "MIT",
+        "Three.js"
+      ],
+      "note": "247 star，MIT 许可；同一波场三引擎高差仅 1.38cm，shoreline 模块带退水泡沫滞留与沙排水。",
+      "detail": [
+        "Release 附 AnyWater-Unreal.zip 与水下逆戟鲸光柱场景（逆戟鲸 CC0）。"
+      ]
+    },
+    {
+      "id": "20261227-mocap-central-sample",
+      "date": "2026-12-27",
+      "title": "MoCap Central Sample Pack：126 段免费真人动捕（Fab $0）",
+      "type": "项目",
+      "source": "主动调研",
+      "url": "https://www.fab.com/listings/fba58a40-dc18-475a-b726-b04345f39697",
+      "tags": [
+        "动捕",
+        "动作",
+        "UE5",
+        "Fab免费",
+        "施法"
+      ],
+      "note": "126 段真人动捕（含巫师施法、待机、踉跄等），UE5 Mannequin 骨骼 30FPS 带手指，Fab Standard License $0。",
+      "detail": [
+        "官网：mocapcentral.com/resources/sample-pack（royalty-free 商用，禁转卖原文件）。"
+      ]
+    },
+    {
+      "id": "20261227-rokoko-free-magic",
+      "date": "2026-12-27",
+      "title": "Rokoko Free Magic Animations：手套真动捕施法包（可商用）",
+      "type": "项目",
+      "source": "主动调研",
+      "url": "https://www.rokoko.com/resources/rokoko-mocap-free-magic-themed-animations",
+      "tags": [
+        "动捕",
+        "施法",
+        "UE5",
+        "免费",
+        "Rokoko"
+      ],
+      "note": "Smartsuit Pro II + Smartgloves 录制，30FPS 导出 Mixamo/UE4/UE5，页面写明可用于商用（需邮箱注册）。",
+      "detail": [
+        "适合做克制的单手施法参考或底子。"
+      ]
+    },
+    {
+      "id": "20261227-kinemiq-free-anims",
+      "date": "2026-12-27",
+      "title": "KinemIQ：460 段免费 UE5 动画（含 285 段真人动捕）",
+      "type": "项目",
+      "source": "主动调研",
+      "url": "https://kinemiq.app/free-animations-for-unreal-engine",
+      "tags": [
+        "动捕",
+        "动作",
+        "UE5",
+        "CC0",
+        "CC-BY"
+      ],
+      "note": "含武术格挡/闪避、34 种走路与待机（来源 100STYLE、ACCAD），支持在线 3D 预览和导出 UE5 FBX。",
+      "detail": [
+        "游戏动画 CC0，动捕 CC-BY（导出自带署名）。"
+      ]
+    },
+    {
+      "id": "20261227-rokoko-fight-10",
+      "date": "2026-12-27",
+      "title": "Rokoko Motion Library：10 段特技替身格斗/持械动捕",
+      "type": "项目",
+      "source": "主动调研",
+      "url": "https://www.rokoko.com/resources/motion-library-10-free-fight-and-weapon-animations",
+      "tags": [
+        "动捕",
+        "格斗",
+        "持械",
+        "免费",
+        "Rokoko"
+      ],
+      "note": "免费动捕栏目 10 段专业特技动作，可用于防御/受击与持械发力参考（需注册）。",
+      "detail": [
+        "无公开动态预览，下载后需实测核验动作清单。"
+      ]
+    },
+    {
+      "id": "20261227-rokoko-walk-run-16",
+      "date": "2026-12-27",
+      "title": "Rokoko：16 段全身带手指走路/跑步循环动捕（可商用）",
+      "type": "项目",
+      "source": "主动调研",
+      "url": "https://www.rokoko.com/resources/rokoko-mocap-16-free-walk-and-run-cycle-animations",
+      "tags": [
+        "动捕",
+        "走路",
+        "跑步",
+        "免费",
+        "Rokoko"
+      ],
+      "note": "Smartsuit Pro II + Smartgloves 录制，30FPS FBX，可商用，适合街上行人和主角步态循环。",
+      "detail": [
+        "下载需邮箱注册。"
+      ]
+    },
+    {
+      "id": "20261227-rokoko-idle-10",
+      "date": "2026-12-27",
+      "title": "Rokoko：10 段日常站姿小动作动捕（可商用）",
+      "type": "项目",
+      "source": "主动调研",
+      "url": "https://www.rokoko.com/resources/rokoko-mocap-10-free-everyday-idle-animations",
+      "tags": [
+        "动捕",
+        "待机",
+        "日常动作",
+        "免费",
+        "Rokoko"
+      ],
+      "note": "10 段全身带手指日常站立小动作，FBX 30FPS，适合每 6–10 秒轮换一次自然待机。",
+      "detail": [
+        "下载需邮箱注册。"
+      ]
+    },
+    {
+      "id": "20261227-kevin-spellcasting-free",
+      "date": "2026-12-27",
+      "title": "Kevin Iglesias：Human Spellcasting Animations FREE（90 文件）",
+      "type": "项目",
+      "source": "主动调研",
+      "url": "https://kevdev.itch.io/human-spellcasting-animations-free",
+      "tags": [
+        "动画",
+        "施法",
+        "UE5",
+        "免费",
+        "商用免署名"
+      ],
+      "note": "覆盖进入施法、待机、退出、5 种魔法攻击、受击、8 向跑（男女各一套），royalty-free 可商用免署名。",
+      "detail": [
+        "含 Unreal/Blender/Godot 包，未标注是否真人动捕（适合做施法状态机模板）。"
+      ]
+    },
+    {
+      "id": "20261227-dogun-sword-shield-free",
+      "date": "2026-12-27",
+      "title": "DOGUN Free Sword & Shield 20 段样例（Fab $0，CC-BY）",
+      "type": "项目",
+      "source": "主动调研",
+      "url": "https://www.fab.com/listings/6e1bc550-9e9d-45e7-a36a-a3bfd50dac85",
+      "tags": [
+        "动画",
+        "防御",
+        "UE5",
+        "Fab免费",
+        "CC-BY"
+      ],
+      "note": "原生 UE5 Mannequin（5.4–5.9），10 root motion + 10 in-place + 6 AnimMontage，含格挡受击。",
+      "detail": [
+        "CC-BY 允许商用需署名。"
+      ]
+    },
+    {
+      "id": "20261227-tsubunova",
+      "date": "2026-12-27",
+      "title": "TsubuNova：浏览器 3D 特效编辑器，导 UE5 插件/Flipbook（MIT）",
+      "type": "仓库",
+      "source": "主动调研",
+      "url": "https://github.com/HarukiExplorer/tsubunova",
+      "tags": [
+        "VFX",
+        "UE5",
+        "MCP",
+        "特效编辑器",
+        "MIT"
+      ],
+      "note": "468 star，MIT 许可；256 零件 88 组合拼 3D 粒子+着色器，导出 UE 5.8 插件/材质安装器或透明 PNG 序列，带 MCP。",
+      "detail": [
+        "支持 Unity/Godot/Unreal，本地离线可运行，冰晶/冲击波/聚物层演示质感亮眼。"
+      ]
+    },
+    {
+      "id": "20261227-aetherfx",
+      "date": "2026-12-27",
+      "title": "AetherFX：确定性 JSON 参数化游戏特效引擎（MIT）",
+      "type": "仓库",
+      "source": "主动调研",
+      "url": "https://github.com/holokat/AetherFX",
+      "tags": [
+        "VFX",
+        "UE5",
+        "MCP",
+        "程序化特效",
+        "MIT"
+      ],
+      "note": "MIT 许可，44 个法术纯 JSON + 程序贴图，支持五段时间轴预览与导出 UE 5.8 插件/Flipbook。",
+      "detail": [
+        "适合学习确定性时间轴参数化 VFX 工作流与 MCP 调参。"
+      ]
+    },
+    {
+      "id": "20261227-openember",
+      "date": "2026-12-27",
+      "title": "OpenEmber：Rust 开源实时烟火模拟器，导 VDB/Flipbook（MIT）",
+      "type": "仓库",
+      "source": "主动调研",
+      "url": "https://github.com/opencodepers/openember",
+      "tags": [
+        "VFX",
+        "烟火",
+        "VDB",
+        "Rust",
+        "MIT"
+      ],
+      "note": "wgpu 256³ 节点图实时火焰/烟雾解算，66 预设，支持导出 PNG/Flipbook/EXR/VDB 给 Blender 与 UE5。",
+      "detail": [
+        "MIT 许可，跨 Win/Mac/Linux，适合离线预烘爆炸与烟尘素材。"
+      ]
+    },
+    {
+      "id": "20261227-fab-dynamic-city",
+      "date": "2026-12-27",
+      "title": "Dynamic City Creator Sample：算法生成现代高楼城市核心区（Fab $0）",
+      "type": "项目",
+      "source": "主动调研",
+      "url": "https://www.fab.com/listings/cfea5a68-2931-40a5-a578-82261247e664",
+      "tags": [
+        "城市",
+        "高楼",
+        "UE5",
+        "Fab免费"
+      ],
+      "note": "DataV 免费样例（Fab Standard License $0），办公塔楼与住宅白天/夜景体量完整，适合中远景高楼群参考。",
+      "detail": [
+        "搭配其商业插件可再生，样例包本身免费。"
+      ]
+    },
+    {
+      "id": "20261227-fab-la-night-city",
+      "date": "2026-12-27",
+      "title": "LA Night City：8K 无人机重建洛杉矶夜景天际线（Fab $0）",
+      "type": "项目",
+      "source": "主动调研",
+      "url": "https://www.fab.com/listings/ef5324ee-fb55-4c4f-a809-f9727e67e32b",
+      "tags": [
+        "城市",
+        "夜景",
+        "远景",
+        "Fab免费"
+      ],
+      "note": "4 张 8K 贴图无人机重建，适合做海对岸/远景天际线夜景背景板。",
+      "detail": [
+        "Fab Standard License $0，仅适合远看。"
+      ]
+    },
+    {
+      "id": "20261227-fab-neighborhood-market",
+      "date": "2026-12-27",
+      "title": "Neighborhood Market Kit：256 件写实街角小超市模块（Fab $0）",
+      "type": "项目",
+      "source": "主动调研",
+      "url": "https://www.fab.com/listings/3b43168e-9116-4c94-87ae-c6d5331f9336",
+      "tags": [
+        "城市",
+        "店铺",
+        "内景",
+        "UE5",
+        "Fab免费"
+      ],
+      "note": "2m 网格含外立面、橱窗反射、货架、冷柜与生鲜面包，昼夜/黄金时刻表现自然。",
+      "detail": [
+        "Fab Standard License $0，适合真实街边店铺与窗内景。"
+      ]
+    },
+    {
+      "id": "20261227-fab-modular-building",
+      "date": "2026-12-27",
+      "title": "PurePolygons Modular Building Set：137 件免费砖楼/店铺模块",
+      "type": "项目",
+      "source": "主动调研",
+      "url": "https://www.fab.com/listings/474a0598-ed86-40b6-baa1-c801d96ef4ab",
+      "tags": [
+        "城市",
+        "店铺",
+        "模块化",
+        "UE5",
+        "Fab免费"
+      ],
+      "note": "含遮阳棚、消防梯、招牌、窗框、门脸，适合快速拼装低层老街与临街店铺。",
+      "detail": [
+        "Fab Standard License $0，注意核查 UE 5.9 材质与碰撞。"
+      ]
+    },
+    {
+      "id": "20261227-fab-supermarket-sample",
+      "date": "2026-12-27",
+      "title": "Modular Supermarket Free Sample：34 件可动便利店/超市设备",
+      "type": "项目",
+      "source": "主动调研",
+      "url": "https://www.fab.com/listings/c13fb6dd-32dc-4933-8d77-6f4a419d9d78",
+      "tags": [
+        "城市",
+        "店铺",
+        "道具",
+        "Fab免费"
+      ],
+      "note": "含可开合冷柜门、卷帘门、收银抽屉与实例化商品货架，适合补街边店内景。",
+      "detail": [
+        "Fab Standard License $0。"
+      ]
+    },
+    {
+      "id": "20261227-treegen-studio",
+      "date": "2026-12-27",
+      "title": "TreeGen Studio (ProcThreeTree)：2,277 种程序化树导 UE5.9 Nanite（MIT）",
+      "type": "仓库",
+      "source": "主动调研",
+      "url": "https://github.com/samg-coder/ProcThreeTree",
+      "tags": [
+        "UE5.9",
+        "树木",
+        "植物",
+        "Nanite",
+        "MIT"
+      ],
+      "note": "1,940 star，MIT 许可；浏览器生成 958 种树 + 灌木草蕨，导 UE 5.9 Nanite + 实例化 + 风动。",
+      "detail": [
+        "在线 Studio：samg-coder.github.io/ProcThreeTree/",
+        "零照片贴图全程序化，适合与扫描树混用补齐林缘和街树。"
+      ]
+    },
+    {
+      "id": "20261227-modular-tree",
+      "date": "2026-12-27",
+      "title": "GoodPie/modular_tree (Mtree)：Blender 节点树导 Pivot Painter 风动",
+      "type": "仓库",
+      "source": "主动调研",
+      "url": "https://github.com/GoodPie/modular_tree",
+      "tags": [
+        "Blender",
+        "树木",
+        "PivotPainter",
+        "GPL-3.0"
+      ],
+      "note": "L 系统/重力/向光节点式长树，原生导出 Pivot Painter 2.0 给 UE5 做风动。",
+      "detail": [
+        "插件本身 GPL-3.0，仅作为离线内部生成器使用，勿把插件代码打进游戏包。"
+      ]
+    },
+    {
+      "id": "20261227-quixel-megascans-free",
+      "date": "2026-12-27",
+      "title": "Quixel Megascans 全库在 Fab 永久免费（含 Megaplants）",
+      "type": "文章",
+      "source": "主动调研",
+      "url": "https://quixel.com/news/update-megascans-are-going-free-again",
+      "tags": [
+        "扫描资产",
+        "Megascans",
+        "Megaplants",
+        "Fab免费"
+      ],
+      "note": "2026-11-05 官方公告：全库真实扫描表面/贴花/道具/植物长期免费，并更新条款允许用于训练 AI。",
+      "detail": [
+        "建议按需选取具体材质/道具（2K 贴图），勿整库盲拉。"
+      ]
+    },
+    {
+      "id": "20261227-daedal-cinematic-luts",
+      "date": "2026-12-27",
+      "title": "DAEDAL Cinematic Looks：8 个 CC0 电影调色 LUT（.cube）",
+      "type": "项目",
+      "source": "主动调研",
+      "url": "https://daedal.art/resources/cinematic-pack/",
+      "tags": [
+        "调色",
+        "LUT",
+        "CC0",
+        "画面",
+        "免费"
+      ],
+      "note": "33 点 .cube 电影调色包（青橙/北欧/阴郁/夜城/森林等 8 款），2.8MB 免登录直下，CC0 许可。",
+      "detail": [
+        "基于 Rec.709，导入 UE 后需结合实际曝光校准。"
+      ]
+    },
+    {
+      "id": "20261227-tailfin",
+      "date": "2026-12-27",
+      "title": "Tailfin：670★ 开源 WebGPU 飞行模拟（322 目的地+天气航拍，MIT）",
+      "type": "仓库",
+      "source": "主动调研",
+      "url": "https://github.com/felixpy/tailfin",
+      "tags": [
+        "飞行",
+        "WebGPU",
+        "天气",
+        "体积云",
+        "MIT"
+      ],
+      "note": "UnrealTail 上游项目，含机舱/航拍 7 机位与云海天气切换，非常适合参考飞行镜头节奏。",
+      "detail": [
+        "在线体验：tailfin.felixpy.com"
+      ]
+    },
+    {
+      "id": "20261227-zicore-cataclysm",
+      "date": "2026-12-27",
+      "title": "Zicore CATACLYSM：轨道到地面无缝降落+雷暴龙卷风演示",
+      "type": "灵感",
+      "source": "主动调研",
+      "url": "https://x.com/ZicoreNeo/status/2133567738958184583",
+      "tags": [
+        "飞行",
+        "大气",
+        "镜头",
+        "视觉参考"
+      ],
+      "note": "33 秒自研行星引擎实时录制：太空俯冲入大气、巨型城市、雷暴龙卷风，镜头衔接流畅。",
+      "detail": [
+        "无开源仓库，只学镜头调度与天气节奏。"
+      ]
+    },
+    {
+      "id": "20261227-ue5-compute-destruction",
+      "date": "2026-12-27",
+      "title": "G4ND44：UE5 Compute Shader + Pivot Painter 破碎系统（MIT）",
+      "type": "仓库",
+      "source": "主动调研",
+      "url": "https://github.com/G4ND44/Unreal-Engine-Compute-Shader-Destory",
+      "tags": [
+        "UE5",
+        "破坏",
+        "ComputeShader",
+        "MIT"
+      ],
+      "note": "用 GPU Compute Shader 批量更新碎块物理，绕开重型 Chaos 预算换更高碎块数，MIT 许可。",
+      "detail": [
+        "UE 5.0 时代代码，升级 UE 5.9 需适配 API。"
+      ]
+    },
+    {
+      "id": "20261227-skeletal-mesh-destruction",
+      "date": "2026-12-27",
+      "title": "SkeletalMeshDestruction：UE 5.6 骨骼网格分级破损与断肢（MIT）",
+      "type": "仓库",
+      "source": "主动调研",
+      "url": "https://github.com/Lim-Young/SkeletalMeshDestruction",
+      "tags": [
+        "UE5",
+        "破坏",
+        "骨骼",
+        "MIT"
+      ],
+      "note": "支持 DLOD 多级破损网格与指定部位断肢，适合头目受击破甲/战损表现，MIT 许可。",
+      "detail": [
+        "基于 UE 5.6，升级 5.9 需适配并准备多级破损网格。"
+      ]
+    },
+    {
+      "id": "20261227-ue5-performance-skill",
+      "date": "2026-12-27",
+      "title": "ue5-performance-skill：UE5 城市场景性能优化 Skill（实测 +52% FPS）",
+      "type": "仓库",
+      "source": "主动调研",
+      "url": "https://github.com/xiaosirongyao/ue5-performance-skill",
+      "tags": [
+        "UE5",
+        "性能优化",
+        "Skill",
+        "Agent"
+      ],
+      "note": "给 Codex/Claude 的固定机位 + 帧时间回放 + 画质代价核对优化流程，作者实测城市 58.83→89.44 FPS。",
+      "detail": [
+        "许可：免费使用/修改/商用/给客户优化，禁止转售 Skill 本身。"
+      ]
     }
   ],
   "meta": {
     "description": "刷 X 刷到的好仓库 / 文章 / 项目 / 灵感收藏夹",
     "how_to_add": "把链接 + 一句话“好在哪”发给苏茜，她会追加到 data.json 并推送到 GitHub Pages",
     "name": "x-finds",
-    "updated": "2026-12-24"
+    "updated": "2026-12-27"
   }
 }
