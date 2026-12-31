@@ -1604,12 +1604,81 @@
       "detail": [
         "许可：免费使用/修改/商用/给客户优化，禁止转售 Skill 本身。"
       ]
+    },
+    {
+      "id": "20261231-three-waterworks-x",
+      "title": "three-waterworks 实时水体技术拆解（X）",
+      "url": "https://x.com/BeyondTheBoxCN/status/2138455099072446963",
+      "type": "文章",
+      "tags": [
+        "水体",
+        "WebGPU",
+        "Three.js",
+        "游戏渲染",
+        "海岸",
+        "实时物理"
+      ],
+      "date": "2026-12-31",
+      "source": "X 用户分享",
+      "note": "实时海浪、尾流、涉水、湿沙、水下光束和海况与画质档解耦；适合研究水体视觉和近远场资源分层。",
+      "detail": [
+        "原帖讨论 three-waterworks，仓库是 https://github.com/voyager-so/three-waterworks 。",
+        "官方 README 声称 M5 Max 28 个 1080p High 场景 P95 GPU 3.6–14.9ms；仅代表其测试平台，不是 UE 或其他硬件实测。",
+        "可借鉴海岸湿沙、交互浮力、尾流泡沫、水下折射和体积光，运行时算法需按各引擎适配。",
+        "状态：参考，未验证引擎集成。"
+      ]
+    },
+    {
+      "id": "20261231-three-waterworks-repo",
+      "title": "three-waterworks：Three.js / WebGPU 实时水体库",
+      "url": "https://github.com/voyager-so/three-waterworks",
+      "type": "仓库",
+      "tags": [
+        "开源",
+        "WebGPU",
+        "Three.js",
+        "水体",
+        "浮力",
+        "水下渲染"
+      ],
+      "date": "2026-12-31",
+      "source": "X 用户分享 / 官方 GitHub",
+      "note": "原生实时水体库，支持海洋、海岸、河流、泳池、波浪破碎、物体浮力和水上/水下视图；适合作为可复用算法与架构参考。",
+      "detail": [
+        "官方 README：MIT 或 Apache-2.0 双许可，Three.js r188/WebGPU。",
+        "在线演示：https://voyager-so.github.io/three-waterworks/ 。",
+        "官方文档包括 Coast、Buoyancy、Dive、River、Foam；海况与画质档独立。",
+        "状态：已核对官方仓库，尚未验证跨引擎集成。"
+      ]
+    },
+    {
+      "id": "20261231-kziox-real3-visual",
+      "title": "KZIOX REAL 3.0：拟真城市画面视觉参考",
+      "url": "https://x.com/astrox031/status/2138321993304768661",
+      "type": "灵感",
+      "tags": [
+        "游戏画质",
+        "光照",
+        "颜色",
+        "水体",
+        "草地",
+        "街道",
+        "视觉参考"
+      ],
+      "date": "2026-12-31",
+      "source": "X 用户分享",
+      "note": "帖子展示更写实的光照色彩、海水、道路草地沙滩、第一人称镜头和多种画面风格，适合作为视觉目标。",
+      "detail": [
+        "原帖来自标记为 Parody account 的 @astrox031；KZIOX REAL 3.0 的实际平台、实现及官方许可尚未独立核实。",
+        "只作画面参考，不把宣传说法当已证技术或可直接商用的资产。",
+        "状态：已读原帖，未验证代码、画面真实性或引擎集成。"
+      ]
     }
   ],
   "meta": {
     "description": "刷 X 刷到的好仓库 / 文章 / 项目 / 灵感收藏夹",
     "how_to_add": "把链接 + 一句话“好在哪”发给苏茜，她会追加到 data.json 并推送到 GitHub Pages",
     "name": "x-finds",
-    "updated": "2026-12-27"
+    "updated": "2026-12-31"
   }
 }
