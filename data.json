@@ -1673,12 +1673,414 @@
         "只作画面参考，不把宣传说法当已证技术或可直接商用的资产。",
         "状态：已读原帖，未验证代码、画面真实性或引擎集成。"
       ]
+    },
+    {
+      "id": "20270102-jackmudr-map-toolkit",
+      "title": "地图开源工具箱：10 个地理应用项目",
+      "url": "https://x.com/Jackmudr/status/2139038650541211683",
+      "type": "文章",
+      "tags": [
+        "地图",
+        "GIS",
+        "开源",
+        "WebGL"
+      ],
+      "date": "2027-01-02",
+      "source": "用户发来（X）",
+      "note": "地图渲染、地理计算、图搜索、瓦片自托管；适合地图编辑和可视化，不是实时游戏地图引擎。",
+      "detail": [
+        "正文已通过公开帖子接口读取。MapLibre / deck.gl 用于地图和密集图层；Turf、H3、ngraph.path 用于离线地理与路径算法；PMTiles 用于静态瓦片。",
+        "开放数据及瓦片仍有独立授权/署名，勿将二维道路图当成三维可通行地面。",
+        "https://github.com/maplibre/maplibre-gl-js",
+        "https://github.com/visgl/react-map-gl",
+        "https://github.com/visgl/deck.gl",
+        "https://github.com/mapbox/supercluster",
+        "https://github.com/JamesLMilner/terra-draw",
+        "https://github.com/Turfjs/turf",
+        "https://github.com/anvaka/ngraph.path",
+        "https://github.com/uber/h3-js",
+        "https://github.com/protomaps/PMTiles",
+        "https://github.com/OvertureMaps/overturemaps-py"
+      ]
+    },
+    {
+      "id": "20270102-beyondbox-raysynapse-stream",
+      "title": "RaySynapse：实时溪流、撞石泡沫与局部水体",
+      "url": "https://x.com/BeyondTheBoxCN/status/2139255377363611934",
+      "type": "文章",
+      "tags": [
+        "游戏开发",
+        "水体",
+        "GPU",
+        "C++",
+        "性能"
+      ],
+      "date": "2027-01-02",
+      "source": "用户发来（X）",
+      "note": "可参考近景局部模拟、远景流向材质的分层水体策略；15–25 米和 30 Hz 是分享者建议，非实测。",
+      "detail": [
+        "原作者演示：https://x.com/georgevibing/status/2138896412851016167",
+        "官方仓库：https://github.com/georgevibing/raysynapse（MIT、C++23、DX12/WebGPU/Vulkan）。",
+        "优先借鉴可转移的局部模拟、泡沫粒子和 GPU 时间分解；不把不同渲染后端直接套到 UE，也不宣称已达到目标帧率。"
+      ]
+    },
+    {
+      "id": "20270102-yagizup-ajian-motion",
+      "title": "Ajian Motion：200 个可编辑人体动作",
+      "url": "https://x.com/yagizupai/status/2139092590389870671",
+      "type": "文章",
+      "tags": [
+        "游戏开发",
+        "动作",
+        "动画",
+        "BVH",
+        "Codex"
+      ],
+      "date": "2027-01-02",
+      "source": "用户发来（X）",
+      "note": "官方6.5提供200组JSON/BVH动作，可重新生成并重定向；动作/代码MIT，示范角色单独非商用条款。",
+      "detail": [
+        "官方仓库：https://github.com/Ajian-Motion/ajian-motion",
+        "官方动作浏览：https://ajian-motion.github.io/ajian-motion/gallery/",
+        "可用于走跑、转身、楼梯、手势和脚接触；实际骨架重定向、脚滑和动作自然度要验证。不要把示范角色直接商用。"
+      ]
+    },
+    {
+      "id": "20270102-jomolos-architecture-audit",
+      "title": "互动建筑样板：对 5 个 Web3D 仓库的现实评估",
+      "url": "https://x.com/Jomolos/status/2139007296705327559",
+      "type": "文章",
+      "tags": [
+        "建筑",
+        "3D",
+        "WebGL",
+        "审美",
+        "AI工具"
+      ],
+      "date": "2027-01-02",
+      "source": "用户发来（X）",
+      "note": "作者提醒不能把接入库等同高质成品；真实光照、材质、导航、性能要多轮修正。",
+      "detail": [
+        "原转引展示：https://x.com/maindrovex/status/2138690191686570350",
+        "Three.js、React Three Fiber、Drei、Open BIM Components、Postprocessing 官方项目均可查，但具体原展示工程是否公开未核实。",
+        "适合网页独立资产审查/BIM建筑与交互原型；不能直接取代游戏引擎的渲染、实体与施工验证。",
+        "https://github.com/mrdoob/three.js",
+        "https://github.com/pmndrs/react-three-fiber",
+        "https://github.com/pmndrs/drei",
+        "https://github.com/ThatOpen/engine_components",
+        "https://github.com/pmndrs/postprocessing"
+      ]
+    },
+    {
+      "id": "20270102-repo-maplibre-maplibre-gl-js",
+      "title": "MapLibre GL JS",
+      "url": "https://github.com/maplibre/maplibre-gl-js",
+      "type": "仓库",
+      "tags": [
+        "地图",
+        "WebGL"
+      ],
+      "date": "2027-01-02",
+      "source": "用户发来（X）",
+      "note": "交互式矢量地图、地形与3D建筑预览；候选世界地图工具。",
+      "detail": [
+        "GitHub许可元数据：未能识别，需逐文件核验",
+        "官方仓库已核验存在；只收藏参考，未安装、未运行。资产和数据可能具有独立许可。"
+      ]
+    },
+    {
+      "id": "20270102-repo-visgl-react-map-gl",
+      "title": "React Map GL",
+      "url": "https://github.com/visgl/react-map-gl",
+      "type": "仓库",
+      "tags": [
+        "地图",
+        "React"
+      ],
+      "date": "2027-01-02",
+      "source": "用户发来（X）",
+      "note": "React 地图交互封装；适合编辑器控制界面。",
+      "detail": [
+        "GitHub许可元数据：未能识别，需逐文件核验",
+        "官方仓库已核验存在；只收藏参考，未安装、未运行。资产和数据可能具有独立许可。"
+      ]
+    },
+    {
+      "id": "20270102-repo-visgl-deck-gl",
+      "title": "deck.gl",
+      "url": "https://github.com/visgl/deck.gl",
+      "type": "仓库",
+      "tags": [
+        "地图",
+        "GPU",
+        "MIT"
+      ],
+      "date": "2027-01-02",
+      "source": "用户发来（X）",
+      "note": "GPU 地理数据图层与大规模可视化；适合交通、热力与层级调试。",
+      "detail": [
+        "GitHub许可元数据：MIT",
+        "官方仓库已核验存在；只收藏参考，未安装、未运行。资产和数据可能具有独立许可。"
+      ]
+    },
+    {
+      "id": "20270102-repo-mapbox-supercluster",
+      "title": "Supercluster",
+      "url": "https://github.com/mapbox/supercluster",
+      "type": "仓库",
+      "tags": [
+        "地图",
+        "算法",
+        "ISC"
+      ],
+      "date": "2027-01-02",
+      "source": "用户发来（X）",
+      "note": "快速地理点聚合，用于地图图标密集场景。",
+      "detail": [
+        "GitHub许可元数据：ISC",
+        "官方仓库已核验存在；只收藏参考，未安装、未运行。资产和数据可能具有独立许可。"
+      ]
+    },
+    {
+      "id": "20270102-repo-jameslmilner-terra-draw",
+      "title": "Terra Draw",
+      "url": "https://github.com/JamesLMilner/terra-draw",
+      "type": "仓库",
+      "tags": [
+        "地图",
+        "编辑器",
+        "MIT"
+      ],
+      "date": "2027-01-02",
+      "source": "用户发来（X）",
+      "note": "交互式地图矢量绘制，适合地块、区域边界和工具选区。",
+      "detail": [
+        "GitHub许可元数据：MIT",
+        "官方仓库已核验存在；只收藏参考，未安装、未运行。资产和数据可能具有独立许可。"
+      ]
+    },
+    {
+      "id": "20270102-repo-turfjs-turf",
+      "title": "Turf.js",
+      "url": "https://github.com/Turfjs/turf",
+      "type": "仓库",
+      "tags": [
+        "GIS",
+        "算法",
+        "MIT"
+      ],
+      "date": "2027-01-02",
+      "source": "用户发来（X）",
+      "note": "模块化地理空间计算；用于地理预处理、面积和相交检查。",
+      "detail": [
+        "GitHub许可元数据：MIT",
+        "官方仓库已核验存在；只收藏参考，未安装、未运行。资产和数据可能具有独立许可。"
+      ]
+    },
+    {
+      "id": "20270102-repo-anvaka-ngraph-path",
+      "title": "ngraph.path",
+      "url": "https://github.com/anvaka/ngraph.path",
+      "type": "仓库",
+      "tags": [
+        "寻路",
+        "算法",
+        "MIT"
+      ],
+      "date": "2027-01-02",
+      "source": "用户发来（X）",
+      "note": "图路径搜索；可做道路网络连通性分析，物理通行需另验。",
+      "detail": [
+        "GitHub许可元数据：MIT",
+        "官方仓库已核验存在；只收藏参考，未安装、未运行。资产和数据可能具有独立许可。"
+      ]
+    },
+    {
+      "id": "20270102-repo-uber-h3-js",
+      "title": "H3 JavaScript",
+      "url": "https://github.com/uber/h3-js",
+      "type": "仓库",
+      "tags": [
+        "GIS",
+        "空间索引",
+        "Apache-2.0"
+      ],
+      "date": "2027-01-02",
+      "source": "用户发来（X）",
+      "note": "六边形空间索引；用于地理统计与区域粗筛。",
+      "detail": [
+        "GitHub许可元数据：Apache-2.0",
+        "官方仓库已核验存在；只收藏参考，未安装、未运行。资产和数据可能具有独立许可。"
+      ]
+    },
+    {
+      "id": "20270102-repo-protomaps-pmtiles",
+      "title": "PMTiles",
+      "url": "https://github.com/protomaps/PMTiles",
+      "type": "仓库",
+      "tags": [
+        "地图",
+        "存储"
+      ],
+      "date": "2027-01-02",
+      "source": "用户发来（X）",
+      "note": "单文件地图瓦片归档；适合静态对象存储和地图分发。",
+      "detail": [
+        "GitHub许可元数据：未能识别，需逐文件核验",
+        "官方仓库已核验存在；只收藏参考，未安装、未运行。资产和数据可能具有独立许可。"
+      ]
+    },
+    {
+      "id": "20270102-repo-overturemaps-overturemaps-py",
+      "title": "Overture Maps Python CLI",
+      "url": "https://github.com/OvertureMaps/overturemaps-py",
+      "type": "仓库",
+      "tags": [
+        "GIS",
+        "开放数据",
+        "MIT"
+      ],
+      "date": "2027-01-02",
+      "source": "用户发来（X）",
+      "note": "读取开放地理数据的工具；数据许可和地面精度需另核。",
+      "detail": [
+        "GitHub许可元数据：MIT",
+        "官方仓库已核验存在；只收藏参考，未安装、未运行。资产和数据可能具有独立许可。"
+      ]
+    },
+    {
+      "id": "20270102-repo-georgevibing-raysynapse",
+      "title": "RaySynapse",
+      "url": "https://github.com/georgevibing/raysynapse",
+      "type": "仓库",
+      "tags": [
+        "水体",
+        "GPU",
+        "C++",
+        "MIT"
+      ],
+      "date": "2027-01-02",
+      "source": "用户发来（X）",
+      "note": "C++23 MIT跨平台3D渲染器，支持DX12/WebGPU/Vulkan；参考水体和渲染流程。",
+      "detail": [
+        "GitHub许可元数据：MIT",
+        "官方仓库已核验存在；只收藏参考，未安装、未运行。资产和数据可能具有独立许可。"
+      ]
+    },
+    {
+      "id": "20270102-repo-ajian-motion-ajian-motion",
+      "title": "Ajian Motion",
+      "url": "https://github.com/Ajian-Motion/ajian-motion",
+      "type": "仓库",
+      "tags": [
+        "动画",
+        "BVH",
+        "游戏开发",
+        "MIT"
+      ],
+      "date": "2027-01-02",
+      "source": "用户发来（X）",
+      "note": "200组JSON/BVH程序化动作；官方代码与独立动作数据MIT，角色AC02非商用单独授权。",
+      "detail": [
+        "GitHub许可元数据：MIT",
+        "官方仓库已核验存在；只收藏参考，未安装、未运行。资产和数据可能具有独立许可。"
+      ]
+    },
+    {
+      "id": "20270102-repo-mrdoob-three-js",
+      "title": "Three.js",
+      "url": "https://github.com/mrdoob/three.js",
+      "type": "仓库",
+      "tags": [
+        "3D",
+        "WebGL",
+        "MIT"
+      ],
+      "date": "2027-01-02",
+      "source": "用户发来（X）",
+      "note": "浏览器三维渲染基础，用于轻量级浏览器3D预览。",
+      "detail": [
+        "GitHub许可元数据：MIT",
+        "官方仓库已核验存在；只收藏参考，未安装、未运行。资产和数据可能具有独立许可。"
+      ]
+    },
+    {
+      "id": "20270102-repo-pmndrs-react-three-fiber",
+      "title": "React Three Fiber",
+      "url": "https://github.com/pmndrs/react-three-fiber",
+      "type": "仓库",
+      "tags": [
+        "3D",
+        "React",
+        "MIT"
+      ],
+      "date": "2027-01-02",
+      "source": "用户发来（X）",
+      "note": "React对Three.js的渲染层；适合三维交互界面。",
+      "detail": [
+        "GitHub许可元数据：MIT",
+        "官方仓库已核验存在；只收藏参考，未安装、未运行。资产和数据可能具有独立许可。"
+      ]
+    },
+    {
+      "id": "20270102-repo-pmndrs-drei",
+      "title": "Drei",
+      "url": "https://github.com/pmndrs/drei",
+      "type": "仓库",
+      "tags": [
+        "3D",
+        "React",
+        "MIT"
+      ],
+      "date": "2027-01-02",
+      "source": "用户发来（X）",
+      "note": "React Three Fiber 可复用助手；相机、控件和场景开发。",
+      "detail": [
+        "GitHub许可元数据：MIT",
+        "官方仓库已核验存在；只收藏参考，未安装、未运行。资产和数据可能具有独立许可。"
+      ]
+    },
+    {
+      "id": "20270102-repo-thatopen-engine_components",
+      "title": "Open BIM Components",
+      "url": "https://github.com/ThatOpen/engine_components",
+      "type": "仓库",
+      "tags": [
+        "BIM",
+        "建筑",
+        "MIT"
+      ],
+      "date": "2027-01-02",
+      "source": "用户发来（X）",
+      "note": "BIM模型浏览、建筑数据与测量交互候选；具体功能版本另核。",
+      "detail": [
+        "GitHub许可元数据：MIT",
+        "官方仓库已核验存在；只收藏参考，未安装、未运行。资产和数据可能具有独立许可。"
+      ]
+    },
+    {
+      "id": "20270102-repo-pmndrs-postprocessing",
+      "title": "Postprocessing",
+      "url": "https://github.com/pmndrs/postprocessing",
+      "type": "仓库",
+      "tags": [
+        "3D",
+        "后处理",
+        "Zlib"
+      ],
+      "date": "2027-01-02",
+      "source": "用户发来（X）",
+      "note": "Three.js后处理框架，可参考曝光、Bloom等视觉预览。",
+      "detail": [
+        "GitHub许可元数据：Zlib",
+        "官方仓库已核验存在；只收藏参考，未安装、未运行。资产和数据可能具有独立许可。"
+      ]
     }
   ],
   "meta": {
     "description": "刷 X 刷到的好仓库 / 文章 / 项目 / 灵感收藏夹",
     "how_to_add": "把链接 + 一句话“好在哪”发给苏茜，她会追加到 data.json 并推送到 GitHub Pages",
     "name": "x-finds",
-    "updated": "2026-12-31"
+    "updated": "2027-01-02"
   }
 }
